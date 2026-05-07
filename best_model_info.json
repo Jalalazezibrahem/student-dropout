@@ -1,0 +1,8 @@
+{
+  "model_name": "Random Forest",
+  "selected_metric": "f1",
+  "average_accuracy": 0.8220279183923915,
+  "average_precision": 0.6763292126701751,
+  "average_recall": 0.8222550467749876,
+  "average_f1": 0.7421762739788149
+}
